@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+*.db
+*.db-shm
+*.db-wal
+
+# Node
+node_modules/
+frontend/dist/
+
+# Backend
+backend/venv/
+backend/.venv-aider-py311/
+backend/workspace/
+backend/repos/
+backend/static/
+backend/*.db
+backend/data/device_identity.json
+
+# Build output
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env (contains secrets)
+.env
+.env.*
+!.env.example
+!.env.sample
+backend/.env
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+react-client/.env
+react-client/.env.*
+!react-client/.env.example
+
+# Logs / runtime
+*.log
+logs/
+*.pid
+*.seed
+*.out
+*.err
+
+# Build cache
+**/dist/
+**/coverage/
+**/*.tsbuildinfo
+
+# Secrets / credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.pub
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.npmrc
+.pypirc
+.envrc
+
+# Aider
+.aider*
+*.db-journal
+
+# Temporary files
+tmp/
+
+# Local debug artifacts / privacy-sensitive dumps
+mobile/.current_screen.png
+mobile/.window_dump*.xml
+mobile/.metro-*.log
+react-client/tsconfig.tsbuildinfo
+
+# Templates
+template/
